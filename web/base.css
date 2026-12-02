@@ -116,8 +116,8 @@ html[data-theme=dark] .glass, html[data-theme=dark] .glass-control { box-shadow:
 .status-dot { width: 6px; height: 6px; border-radius: 50%; background: #4795f6; box-shadow: 0 0 0 4px #4795f610; flex-shrink: 0; }
 .intro-copy { font-size: 17px; color: var(--muted); line-height: 1.7; letter-spacing: -.25px; }
 .filters { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 3px; border-radius: 23px; padding: 5px; }
-.filter { background: transparent; border: 1px solid transparent; border-radius: 18px; padding: 8px 13px; display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 550; color: var(--muted); white-space: nowrap; transition: background .2s, color .2s, box-shadow .2s; }
-.filter>span { font-size: 9px; opacity: .8; }
+.filter { background: transparent; border: 1px solid transparent; border-radius: 18px; padding: 8px 14px; display: flex; align-items: baseline; gap: 7px; font-size: 12px; font-weight: 550; color: var(--muted); white-space: nowrap; transition: background .2s, color .2s, box-shadow .2s; }
+.filter>span { font-size: 10px; opacity: .8; font-variant-numeric: tabular-nums; }
 .filter.active { background: #ffffffeb; border-color: #ffffff; color: var(--text); box-shadow: 0 2px 7px #1a2b4c12, inset 0 1px 0 #fff; }
 .filter:hover:not(.active) { background: #ffffff40; color: var(--text); }
 html[data-theme=dark] .filter.active { background: #6a7a9642; border-color: #dbe9ff20; box-shadow: 0 2px 6px #00000020, inset 0 1px 0 #ffffff12; }
