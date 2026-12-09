@@ -124,6 +124,9 @@ For building your own page or tools on top. Every request needs `Authorization: 
 | `DELETE /memory/api` with `{"ids": [1, 2]}` | Delete memories. |
 | `GET /memory/api?core=1` | Core instructions, their version and history. |
 | `PUT /memory/api` with `{"content": "...", "version": 3}` | Save Core instructions. `version` is the one `GET /memory/api?core=1` returned; the save fails with 409 if it is stale. |
+| `PUT /memory/api` with `{"restore": 2, "version": 3}` | Restore an earlier version of Core instructions, by its history id. |
+| `GET /memory/api?review=1` | Cleanup proposals. |
+| `POST /memory/api` with `{"proposal": 1, "decision": "approve"}` | Decide on a proposal: `approve` (optional `text` replaces the final memory), `reject` or `undo`. |
 
 A page you build needs its own sign-in: this server only knows the token, and the token should never reach a browser.
 

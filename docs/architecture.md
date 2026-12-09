@@ -6,6 +6,9 @@
 api/mcp.ts           MCP endpoint (Streamable HTTP, stateless)
 api/memory.ts        Bearer-token API
 lib/memory/          store (SQL), tools, Core instructions, PGlite helper
+lib/server.ts        MCP server definition
+lib/local-*.ts       Local runner: routes, database selection, request guard
+lib/pages.ts         Local Web UI pages
 lib/mcp-http.ts      Token check and transport shared by the endpoint
 scripts/             local server, Core command, tests
 web/                 Memory UI assets and local shell (local runner only)
